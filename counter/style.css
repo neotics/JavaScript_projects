@@ -1,0 +1,51 @@
+body {
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+main {
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.counter {
+    font-size: 64px;
+    font-weight: 900;
+}
+
+.btn-wrapper {
+    margin: 0 auto;
+    width: 100%;
+}
+
+.btn {
+    width: 120px;
+    height: 30px;
+    border-radius: 8px;
+    border: 1px solid grey;
+    cursor: pointer;
+    margin-right: 20px;
+    text-transform: capitalize;
+}
+
+.btn.red{
+    background-color: crimson;
+    color: white;
+}
+
+.btn.green{
+    background-color: cadetblue;
+    color: white;
+}
+
+.btn.main{
+    background-color:cornflowerblue;
+    color: white;
+}
+
+.btn:active {
+    scale: calc(1.05);
+}

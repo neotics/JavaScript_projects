@@ -1,0 +1,35 @@
+.container {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+#dise {
+    font-size: 2rem;
+    width: 200px;
+    text-align: center;
+}
+
+#roll {
+    font-size: 2rem;
+    padding: 5px 10px;
+    background-color:cadetblue;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
+
+#diceResult {
+    margin: 30px 0;
+}
+
+#diceImages {
+    display: flex;
+    flex-wrap: wrap;
+    width: 500px;
+    gap: 25px;
+    text-align: center;
+    margin: 0 auto;
+}

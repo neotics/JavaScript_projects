@@ -1,0 +1,63 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+}
+.form input, .form label {
+    cursor: pointer;
+}
+
+.form-section {
+    display: flex;
+    flex-direction: row;
+    font-size: 1.4rem;
+    gap: 10px;
+    font-weight: 500;
+}
+
+.length-section {
+    margin-top: 20px;
+}
+
+.length-section input, .length-section label {
+    cursor: auto;
+}
+
+#length {
+    width: 100px;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.generate { 
+    width: 200px;
+    height: 40px;
+    font-size: large;
+    font-weight: bold;
+    margin: 30px 0;
+    border-radius: 12px;
+    border: none;
+    background-color: hsl(180, 25%, 25%);
+    color: whitesmoke;
+    cursor: pointer;
+}
+
+.generate:hover{
+    background-color: hsl(180, 25%, 30%);
+}
+
+.generate:active {
+    background-color: hsl(180, 25%, 35%);
+}
+
+#result {
+    font-size: 1.2rem;
+    font-weight: 600;
+}

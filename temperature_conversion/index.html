@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Conversion App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form id="form">
+        <h1 class="title" >Temperature conversion:</h1>
+        <input type="number" id="degree" value="0" required>
+
+        <section>
+            <input type="radio" name="temp" id="celcius" required>
+            <label for="celcius" class="temp_label celcius_label">Fahranheit --> Celcius</label>
+        </section>
+        
+        <section>
+            <input type="radio" name="temp" id="fahranheit" required>
+            <label for="fahranheit" class="temp_label fahranheit_label">Celcius --> Fahranheit</label>
+        </section>
+        
+        <button type="button" id="submit">Submit</button>
+
+        <h1 id="result"></h1>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
